@@ -384,21 +384,3 @@ python telegram_bot.py
 
 ---
 
-## 📄 License
-
-This project was built for **GLITCHCON 2.0** hackathon and is intended for educational / demonstration purposes.
-
----
-
-## 👨‍💻 Team
-
-**Team Bugged · GKM_13 · GLITCHCON 2.0**
-
-| Name | Reg No |
-|------|--------|
-| Sanjana Moturi | 23BPS1155 |
-| Sanjay R | 23BPS1119 |
-| Sahana R | 23BPS1190 |
-| Suvan B | 23BPS1023 |
-| Sowmya P | 23BPS1102 |
-| Gurhoshiaa S | 23BPS1006 |
